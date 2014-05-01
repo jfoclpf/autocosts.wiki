@@ -1,3 +1,3 @@
-This simulator will allow you to find the true cost of owning a car in the United Kingdom. It will normally give you a good estimate of what you really need to spend to afford owning a car. As your motor bills come in at different points over the year, it's often difficult to really appreciate your total spend on your car.
+This simulator will allow you to find the true cost of owning a car. It will normally give you a good estimate of what you really need to spend to afford owning a car. As your motor bills come in at different points over the year, it's often difficult to really appreciate your total spend on your car.
 
 Be realistic on the input values. For unexpected bills, such as accident repairs or fines, think how much you have spent on those items during the last few years. By default these calculations are monthly based. Use the the dot symbol for decimal notation, for example 8.7 miles between home and workplace.
