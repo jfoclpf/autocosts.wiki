@@ -33,10 +33,10 @@ Considering you drive to work?
 a) yes
 
    If selected, then show:
-     - Day(s) per week you drive to work                               [textbox] days/week        ---> x
-     - Miles you drive between home and workplace (just one way)       [textbox] {mi/km/etc.}     ---> y
+     - Day(s) per week you drive to work                           [textbox] days/week     ---> x
+     - Miles you drive between home and workplace (just one way)   [textbox] {mi/km/etc.}  ---> y
      - Miles you drive on average during the days you don't take your car to workplace:  
-                                                                       [textbox] { mi/km/etc.}    ---> z
+                                                                   [textbox] { mi/km/etc.} ---> z
 
 b) no (default) If selected, then show:
       - Miles you drive [textbox] per [dropdown with values: month, two month, trimester, semester, year]                                                                                                  
