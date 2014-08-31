@@ -3,13 +3,13 @@
 What is your net income?
 
 a) Income per year  (default)  
-    If selected, then show:            [textbox] {currency}/year    ---> Iy
+    If selected, then show:            [textbox] {currency}/year  ---> Iy
 b) Income per month   
-    If selected, then show:            [textbox] {currency}/month   ---> x
-                                       [textbox] months/year        ---> y
+    If selected, then show:            [textbox] {currency}/month ---> x
+                                       [textbox] months/year      ---> y
 c) Income per week  
-    If selected, then show:            [textbox] {currency}/week    ---> x
- 				       [textbox] weeks/year         ---> y
+    If selected, then show:            [textbox] {currency}/week  ---> x
+ 				       [textbox] weeks/year       ---> y
 d) Income per hour  
     If selected, then show: 	    [textbox] {currency}/hour     ---> x
                                     [textbox] hours/week          ---> y
