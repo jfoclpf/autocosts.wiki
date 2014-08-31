@@ -46,11 +46,13 @@ b) no (default) If selected, then show:
 4. Time spent in driving
 
 If in the "Fuel" (form part 2) or in the "Distance" section  was selected "no" (Considering you drive to work?), then show:
-     - How many minutes you drive?             [textbox] minutes/day ---> w
-                                               [textbox] days/month  ---> v
+     - How many minutes you drive?    [textbox] minutes/day ---> w
+                                      [textbox] days/month  ---> v
 If in the "Fuel" (form part 2) or in the "Distance" section  was selected "yes" (Considering you drive to work?),  then show:
-    - How many minutes you drive from home to workplace? (just one way)                [textbox] min   ---> x
-    - How many minutes you drive in the days you don't take the car to workplace?      [textbox] min   ---> y
+    - How many minutes you drive from home to workplace? (just one way)
+                                      [textbox] min         ---> x
+    - How many minutes you drive in the days you don't take the car to workplace?
+                                      [textbox] min         ---> y
 
 
 Table Financial effort
