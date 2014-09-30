@@ -4,7 +4,7 @@ The project is optimized for a web-base version, but it can be easily adapted to
 
 The connections to databases, in a off-line option is also easy to adapt, changing only few lines of code, in the function _submit_data()_ called when the user clicks the Run button. 
 
-The colourful charts are taken from [Google Charts](http://developers.google.com/chart/), so if you'd like to have them off-line or in other platforms you must find other solutions, like hosted charts platforms. The drawing of the charts are in the _drawChartsResult()_ function. 
+The colourful charts are taken from [Google Charts](http://developers.google.com/chart/), so if you'd like to have them off-line or in other platforms you must find other solutions, like hosted charts platforms. The drawing of the charts are in the _drawChartsResult()_ function. To remove the charts simply remove the correspondent divs whose ids are _chart_div_ and _graph_div_
 
 The back-end of the project is purely Javascript, though the middle-end and user-end uses a lot of php, mainly for the translated words got from the translation files.
 
