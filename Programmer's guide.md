@@ -1,7 +1,7 @@
 ## Purpose
 This calculator allows users you to find the true cost of owning a car. It will normally give them a good estimate of what they really need to spend to afford owning and running a car. As the motor bills come in at different points over the year, it's often difficult to really appreciate the total spend on cars. The test version is found at [http://autocosts.org/XX](http://autocosts.org/XX).
 
-## For more than 20 countries
+### For more than 20 countries
 The project is optimized for a web-based version, but it can be easily adapted to other platforms. It can be forked as well only for one specific country taken from the folder _country_files_ in which we find the [php files translations](https://github.com/jfoclpf/autocosts/tree/master/country%20files) for more than 20 languages/countries. The **XX** stands for the 2-letter [ISO country code](http://en.wikipedia.org/wiki/ISO_3166-1_alpha-2), and not for the language, since for example United Kingdom and Australia have the same language but different realities concerning the taxes, the terms applied to automobile costs and the units for fuel efficiency. The translations files apply therefore only to the selected country.
 
 The project already considers all the units and fuel efficiency cases, different in many countries. The variations for fuel efficiency are l/100km, km/l, mpg(US), mpg(imp) and for distance are km, miles and mil (Nordic mile=10km)
