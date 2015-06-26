@@ -4,13 +4,13 @@ _The model American male devotes more than 1600 hours a year to his car. He sits
 
 ###Technical definition of Consumer speed
 
-It is known by classical mechanics that the average kinetic speed v_k of an automobile and its passengers is simply the amount of space the car travels, divided by the elapsed time, i.e.:
+It is known by classical mechanics that the average kinetic speed ![](http://upload.wikimedia.org/math/9/b/e/9be2b312aeb2085a6811d75d276a406c.png) of an automobile and its passengers is simply the amount of space the car travels, divided by the elapsed time, i.e.:
 
 ![](http://upload.wikimedia.org/math/4/9/b/49b12bfeb9bb12f5082dc5922153f88c.png)
 
-where d is the distance travelled by the car and t_t is the travelled time, i.e., the time elapsed during the travel.
+where d is the distance travelled by the car and ![](http://upload.wikimedia.org/math/1/1/e/11e678f616d33340b37613227491dfea.png) is the travelled time, i.e., the time elapsed during the travel.
 
-Though, to access the consumer speed, we must sum the amount of time, the car owner strictly allocates to work to afford such travelled distance. Then the consumer speed v_v is:
+Though, to access the consumer speed, we must sum the amount of time, the car owner strictly allocates to work to afford such travelled distance. Then the consumer speed ![](http://upload.wikimedia.org/math/7/7/0/770c3eaf55d06fa7076379ea3b04a807.png) is:
 
 ![](http://upload.wikimedia.org/math/8/6/4/864d46ccc69ecea42893b9ce5529de86.png)
 
