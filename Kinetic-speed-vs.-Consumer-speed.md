@@ -4,16 +4,26 @@ _The model American male devotes more than 1600 hours a year to his car. He sits
 
 It is known by classical mechanics that the average kinetic speed v_k of an automobile and its passengers is simply the amount of space the car travels, divided by the elapsed time, i.e.:
 
-![](https://upload.wikimedia.org/math/4/9/b/49b12bfeb9bb12f5082dc5922153f88c.png)
+![](http://upload.wikimedia.org/math/4/9/b/49b12bfeb9bb12f5082dc5922153f88c.png)
 
 where d is the distance travelled by the car and t_t is the travelled time, i.e., the time elapsed during the travel.
+
 Though, to access the virtual speed, we must sum the amount of time, the car owner strictly allocates to work to afford such travelled distance. Then the virtual speed v_v is:
-v_v=\frac{d}{t_t+t_w}
+
+![](http://upload.wikimedia.org/math/8/6/4/864d46ccc69ecea42893b9ce5529de86.png)
+
 where t_w is the time the driver needs to work, to afford doing that travelled distance d using such car.
-Example
+
+## Example
+
 James (an example), a common car owner and driver who takes his car to get to work, spends totally (standing and running costs) on his car an average of €5000 per year. Considering James just uses his car to get to work and that one year has around 250 business days, James pays on average €20 per working day to afford his car. Consider the James' average net salary is €10 per hour; then James needs to work 2 hours per day just to afford his mean of transport to get to work, time strictly allocated to pay his car bills.
+
 If he lives 20 km away from his workplace and he gets there in half an hour, then he makes 40 km per day during one hour (round trip). His kinetic average speed would then be:
-v_k=\frac{40\ km}{1\ h}=40\ km/h
-Though, James needs on average 2 hours per day just to afford his car, working time budget strictly allocated for paying his car bills, so his virtual speed would be:
-v_v=\frac{40\ km}{1\ h+2\ h}\approx 13\ km/h
+
+![](http://upload.wikimedia.org/math/0/0/8/008d710c61be293c536656111ffcc9a1.png)
+
+Though, James needs on average 2 hours per day just to afford his car, working time budget strictly allocated for paying his car bills, so his consumer speed would be:
+
+![](http://upload.wikimedia.org/math/f/f/0/ff09a6ccee03964de0912f7ed8e534b8.png)
+
 just 1/3 of his kinetic speed.
