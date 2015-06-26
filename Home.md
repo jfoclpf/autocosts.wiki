@@ -6,7 +6,6 @@ The project is optimized for a web-based version, but it can be easily adapted t
 
 The project already considers all the units and fuel efficiency cases, different in many countries. The variations for fuel efficiency are l/100km, km/l, mpg(US), mpg(imp) and for distance are km, miles and mil (Nordic mile=10km)
 
-## Fork it
 ### Layout
 If you don't need a web-based version of the project or if you simply want its pure clean core version, you'll not need all the accessory HTML divs around the centre div. In the [layout folder](https://github.com/jfoclpf/autocosts/tree/master/layout) just consider then the three files with the form parts. Change **i.php** accordingly removing the unnecessary HTML divs, as it shall not be that difficult.
 
