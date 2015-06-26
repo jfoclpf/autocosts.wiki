@@ -7,8 +7,6 @@ The car costs items **autocosts** take into account are:
 * Inspection
 * Car taxes
 
-
-
 ### Running costs
 * Fuel
 * Maintenance
