@@ -2,10 +2,12 @@ The car costs items **autocosts** take into account are:
 
 ### Standing costs
 * Depreciation
-* Car taxes
 * Insurance
-* Inspection
 * Car finance
+* Inspection
+* Car taxes
+
+
 
 ### Running costs
 * Fuel
