@@ -22,5 +22,3 @@ The project is already adapted to mobile devices, since CSS file changes the lay
 The back-end of the project is purely Javascript, though the middle-end and user-end uses a some php, mainly for the translated words got from the translation files.
 
 An easy way to get a pure HTML/JS version of the project for a certain country might be simply surfing to the country version of the site **http://autocosts.org/XX** where XX is the 2-letters country code, and obtain the generated HTML/JS code, using a browser like Firefox, pressing CTRL-U.
-
-Any question report an issue!
