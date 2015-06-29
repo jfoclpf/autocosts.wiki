@@ -8,14 +8,14 @@ It is known by classical mechanics that the average kinetic speed ![](http://upl
 
 ![](http://upload.wikimedia.org/math/4/9/b/49b12bfeb9bb12f5082dc5922153f88c.png)
 
-where d is the distance travelled by the car and ![](http://upload.wikimedia.org/math/1/1/e/11e678f616d33340b37613227491dfea.png) is the travelled time, i.e., the time elapsed during the travel.
+where ![](http://upload.wikimedia.org/math/8/2/7/8277e0910d750195b448797616e091ad.png) is the distance travelled by the car and ![](http://upload.wikimedia.org/math/1/1/e/11e678f616d33340b37613227491dfea.png) is the travelled time, i.e., the time elapsed during the travel.
 
 ### Consumer speed
 Though, to access the consumer speed, we must sum the amount of time, the car owner strictly allocates to work to afford such travelled distance. Then the consumer speed ![](http://upload.wikimedia.org/math/7/7/0/770c3eaf55d06fa7076379ea3b04a807.png) is:
 
 ![](http://upload.wikimedia.org/math/8/6/4/864d46ccc69ecea42893b9ce5529de86.png)
 
-where t_w is the time the driver needs to work, to afford doing that travelled distance d using such car.
+where ![](http://upload.wikimedia.org/math/1/6/d/16ddbd5f57b122b86092245cbbfad8ce.png) is the time the driver needs to work, to afford doing that travelled distance ![](http://upload.wikimedia.org/math/8/2/7/8277e0910d750195b448797616e091ad.png) using such car.
 
 ### Example
 
