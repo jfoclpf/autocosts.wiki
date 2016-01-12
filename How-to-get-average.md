@@ -1,6 +1,4 @@
-The DB has a lot of inputs for several users.
-
-The main functions are in [statsFunctions.js](https://github.com/jfoclpf/autocosts/blob/master/db_stats/statsFunctions.js)
+The DB has a lot of inputs from several users and some inputs belong to the same user. The main functions to obtain the average are in [statsFunctions.js](https://github.com/jfoclpf/autocosts/blob/master/db_stats/statsFunctions.js)
 
 1) Many inputs belong to same user, so there is need to calculate the averages of the average. Therefore we find two for loop cycles. The i cycle refers to an matrix with unique user ids for the specific country, while the j cycle refers to a matrix with all the information provided on the DB for that specific country.
 
