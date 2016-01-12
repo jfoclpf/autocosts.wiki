@@ -3,7 +3,9 @@ The DB has a lot of inputs for several users.
 The main functions are in [statsFunctions.js](https://github.com/jfoclpf/autocosts/blob/master/db_stats/statsFunctions.js)
 
 1) Many inputs belong to same user, so there is need to calculate the averages of the average. Therefore we find two for loop cycles. The i cycle refers to an matrix with unique user ids for the specific country, while the j cycle refers to a matrix with all the information provided on the DB for that specific country.
-![](https://cloud.githubusercontent.com/assets/3984909/12252031/ce57cc9e-b8d3-11e5-8bb9-377b82a8f6f8.jpg)
+
+![](https://cloud.githubusercontent.com/assets/3984909/12252074/30912cb6-b8d4-11e5-9408-0de1d0f38604.jpg)
+
 2) It is checked if the entry does not come from a bot. The first input from the user, must be greater than MIN_TIME_TO_FILL_FORM
 
 3) Then, the the calculation is made using the functions calculate_costs from [coreFunctions.js](https://github.com/jfoclpf/autocosts/blob/master/js/coreFunctions.js)
