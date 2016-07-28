@@ -8,4 +8,4 @@ The rules to assess the country standard domain for each country available in th
 
 3. If, none of the preceding possibilities is available, the main domain autocosts.info shall be used as a standard for the country domain.
 
-4. All the other domains still in use that do not fulfil these rules shall be let to expire. 
+4. Any other possibility or domain combination that do not fulfil these rules shall not be registered. All the other domains still in use that do not fulfil these rules shall be let to expire. 
