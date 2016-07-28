@@ -1,3 +1,5 @@
+##Rules
+
 This shall be the domain name policy for the several domains that serve the project of the Automobile Costs Calculator, whose main domain is **autocosts.info**.
 
 The rules to assess the country standard domain for each country available in the project, are: 
@@ -9,3 +11,19 @@ The rules to assess the country standard domain for each country available in th
 3. If, none of the preceding possibilities is available, the main domain autocosts.info shall be used as a standard for the country domain.
 
 4. Any other possibility or domain combination that do not fulfil these rules shall not be registered. All the other domains still in use that do not fulfil these rules shall be let to expire. 
+
+
+## Registered domains
+
+That fulfil rule number 1:
+
+autocustos.pt<br>
+autocostes.es<br>
+autocosti.it<br>
+autocouts.fr<br>
+
+That fulfil rule number 2:
+
+autocosts.info (due to English speaking countries)<br>
+autocostos.info (due to Latin American countries)<br>
+autocustos.info (due to Brazil)<br>
