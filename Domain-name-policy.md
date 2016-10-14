@@ -27,3 +27,4 @@ That fulfil rule number 2:
 autocosts.info (due to English speaking countries)<br>
 autocostos.info (due to Latin American countries)<br>
 autocustos.info (due to Brazil)<br>
+autokoszty.info (due to Poland)<br>
