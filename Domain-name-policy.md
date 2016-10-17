@@ -21,6 +21,7 @@ autocustos.pt<br>
 autocostes.es<br>
 autocosti.it<br>
 autocouts.fr<br>
+autocosturi.ro<br>
 exodaautokinitou.gr<br>
 
 That fulfil rule number 2:
