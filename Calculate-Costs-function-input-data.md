@@ -1,4 +1,4 @@
-The core function which receives the core data, for example from the user input form, and calculates the car costs, has as input, an object with the following structure:
+The core function `calculateCosts` which receives the core data, for example from the user input form, and calculates and outputs the car costs object, has as input, an object with the following structure:
 
 ```
 {
