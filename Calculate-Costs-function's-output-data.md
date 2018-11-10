@@ -18,19 +18,22 @@ The returned calculated data object has the following structure (the values are 
         fines,
         washing
     },
-    "publicTransports": {        
-        PtOverCarCostsRatioThreshold, //ratio (total price of public transports)/(total price of car), under which it shows the alternatives of public transports        
-        otherPtOverCarCostsRatioThreshold, //ratio of (costs of Public Transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)
-        taxiPricePerDistance,  //average price of taxi per unit distance
-        display,               //boolean function that says if public transporst alternatives are shown
+
+    publicTransports: { 
+        calculated,                             //boolean whether the public transports object is filled in       
+        ptOverCarCostsRatioThreshold,           //ratio (total price of public transports)/(total price of car), under which it shows the alternatives of public transports        
+        otherPtOverCarCostsRatioThreshold,      //ratio of (costs of Public Transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)
+        taxiPricePerDistance,                   //average price of taxi per unit distance
+        display,                                //boolean function that says if public transporst alternatives are shown
         totalCostsOfPublicTransports,           //total costs of public transports for family
         totalAlternativeCostsWhenUserHasNoCar,  //total alternative costs by not having a car
-        PtOverCarCostsRatio,                    //public transports over car costs ratio
-        taxiCosts,  //amount set to the usage of taxi as an alternative to car
-        possibleKmDoneByTax,  //km that could be done by taxi with such amount
-        displayOtherPt,      //boolean for further alternative public transports
-        otherPtCosts   //amount of costs set to such alternatives
+        ptOverCarCostsRatio,                    //public transports over car costs ratio
+        taxiCosts,                              //usage of taxi as an alternative to car
+        possibleKmDoneByTax,                    //km that could be done by taxi with amount of this.taxiCosts
+        displayOtherPt,                         //boolean for further alternative public transports
+        otherPtCosts                            //costs set to further alternative public transports (train, outside residence city, etc.)
     },
+
     "drivingDistance": {
         "perYear": ,
         "drive_to_work_days_per_week": 0,
