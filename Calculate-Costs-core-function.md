@@ -51,10 +51,10 @@ The core function `calculateCosts` which receives the core data, for example fro
             },
             noCarToJob : {
                 distancePerPeriod,
-                period             //month, two months,  trimester, semester, year
+                period              //month, two months,  trimester, semester, year
             },
-            fuelEfficiency, //fuel efficiency of the vehicle
-            fuelPrice       //fuel price per unit volume
+            fuelEfficiency,         //fuel efficiency of the vehicle
+            fuelPrice               //fuel price per unit volume
         }
     },
 
@@ -71,37 +71,37 @@ The core function `calculateCosts` which receives the core data, for example fro
     },
 
     tolls: {
-        calculationBasedOnDay, //binary variable: "true" or "false"
+        calculationBasedOnDay,   //binary variable: "true" or "false"
         yesBasedOnDay: {
             amountPerDay,
             daysPerMonth
         },
         noBasedOnDay: {
             amountPerPeriod,
-            period          //month, two months,  trimester, semester, year
+            period               //month, two months,  trimester, semester, year
         }
     },
 
     fines: {
         amountPerPeriod,
-        period           //month, two months,  trimester, semester, year
+        period                   //month, two months,  trimester, semester, year
     },
 
     washing: {
         amountPerPeriod,
-        period           //month, two months,  trimester, semester, year
+        period                   //month, two months,  trimester, semester, year
     },
 
     //Form Part 3
     publicTransports: {
-        isOk,            //boolean whether this section was correctly filled in
+        isOk,                    //boolean whether this section was correctly filled in
         numberOfPeopleInFamily,
         monthlyPassCost
     },
 
     income: {
-        isOk,         //boolean whether this section was correctly filled in
-        incomePeriod, //"year", "month", "week" or "hour"
+        isOk,           //boolean whether this section was correctly filled in
+        incomePeriod,   //"year", "month", "week" or "hour"
         year: {
             amount
         },
@@ -127,7 +127,7 @@ The core function `calculateCosts` which receives the core data, for example fro
     },
 
     distance: {
-        considerCarToJob, //binary variable: "true" or "false"
+        considerCarToJob,    //binary variable: "true" or "false"
         carToJob: {
             daysPerWeek,
             distanceBetweenHomeAndJob,
@@ -179,7 +179,7 @@ The returned calculated data object has the following structure:
         calculated,                              //boolean whether the public transports info was calculated
         totalCostsOfPublicTransports,            //total costs of public transports for whole family              
         totalAlternativeCostsWhenUserHasNoCar,   //total alternative costs by not having a car
-        furtherPublicTransports:{                //further alternative public transports (train, outside residence city, etc.),
+        furtherPublicTransports: {               //further alternative public transports (train, outside residence city, etc.),
             display,                             //boolean for further alternative public transports
             costs,                               //costs set to these further public transports
         },
@@ -216,6 +216,7 @@ The returned calculated data object has the following structure:
     },
 
     externalCosts: {
+        calculated,                //boolean
         handbookOfeExternalCostsURL,
         pollution,
         greenHouseGases,
