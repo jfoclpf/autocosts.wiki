@@ -3,37 +3,36 @@ The core function `calculateCosts` in the file `coreFunctions.js` gets as input 
 The returned calculated data object has the following structure (the values are just a simple example):
 
 ```
-calculatedData: {
-    "monthly_costs": {
-        "depreciation": 47.16981132075472,
-        "insurance": 33.333333333333336,
-        "credit": 0,
-        "inspection": 0.5094339622641509,
-        "car_tax": 4.166666666666667,
-        "fuel": 170,
-        "maintenance": 25,
-        "repairs_improv": 12.5,
-        "parking": 20,
-        "tolls": 20,
-        "fines": 0.8333333333333334,
-        "washing": 3.3333333333333335
+{
+    monthlyCosts: {
+        depreciation,
+        insurance,
+        credit,
+        inspection,
+        car_tax,
+        fuel,
+        maintenance,
+        repairs_improv,
+        parking,
+        tolls,
+        fines,
+        washing
     },
-    "public_transports": {
-        "ptcosts_carcosts_ratio_threshold": 0.9,
-        "other_pt_ratio_threshold": 0.6,
-        "taxi_price_per_km": 1.5,
-        "total_price_pt": 160,
-        "total_altern": 336.84591194968556,
-        "pt_carcost_ratio": 0.4749946320378651,
-        "taxi_cost": 88.42295597484278,
-        "km_by_taxi": 58.94863731656185,
-        "display_other_pt": true,
-        "other_pt": 88.42295597484278
+    "publicTransports": {
+        calculated, //boolean
+        ratioThreshold,
+        ratioThreshold2,
+        taxiPricePerKm,
+        totalCostsPt,
+        totalAltern,
+        pt_carcost_ratio,
+        taxiCost,
+        distanceByTaxi,
+        displayOtherPt,
+        other_pt
     },
-    "alternative_to_car_costs_calculated": true,
-    "fin_effort_calculated": false,
-    "driving_distance": {
-        "drive_per_year": 1680,
+    "drivingDistance": {
+        "perYear": ,
         "drive_to_work_days_per_week": 0,
         "dist_home_job": 0,
         "journey_weekend": 0,
