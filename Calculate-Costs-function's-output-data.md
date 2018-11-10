@@ -39,7 +39,7 @@ The returned calculated data object has the following structure (the values are 
         }
     },
 
-    "drivingDistance": {
+    drivingDistance: {
         calculated,                             //boolean
         perMonth,                               //total distance driven per month
         perYear,                                //total distance driven per year
@@ -60,7 +60,7 @@ The returned calculated data object has the following structure (the values are 
         hoursPerYear               //number of hours driven per year
     },
 
-    "externalCosts": {
+    externalCosts: {
         handbookOfeExternalCostsURL,
         pollution,
         greenHouseGases,
