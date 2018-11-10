@@ -18,18 +18,18 @@ The returned calculated data object has the following structure (the values are 
         fines,
         washing
     },
-    "publicTransports": {
-        calculated, //boolean
-        ratioThreshold,
-        ratioThreshold2,
-        taxiPricePerKm,
-        totalCostsPt,
-        totalAltern,
-        pt_carcost_ratio,
-        taxiCost,
-        distanceByTaxi,
-        displayOtherPt,
-        other_pt
+    "publicTransports": {        
+        PtOverCarCostsRatioThreshold, //ratio (total price of public transports)/(total price of car), under which it shows the alternatives of public transports        
+        otherPtOverCarCostsRatioThreshold, //ratio of (costs of Public Transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)
+        taxiPricePerDistance,  //average price of taxi per unit distance
+        display,               //boolean function that says if public transporst alternatives are shown
+        totalCostsOfPublicTransports,           //total costs of public transports for family
+        totalAlternativeCostsWhenUserHasNoCar,  //total alternative costs by not having a car
+        PtOverCarCostsRatio,                    //public transports over car costs ratio
+        taxiCosts,  //amount set to the usage of taxi as an alternative to car
+        possibleKmDoneByTax,  //km that could be done by taxi with such amount
+        displayOtherPt,      //boolean for further alternative public transports
+        otherPtCosts   //amount of costs set to such alternatives
     },
     "drivingDistance": {
         "perYear": ,
