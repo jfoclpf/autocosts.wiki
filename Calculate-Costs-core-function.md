@@ -94,7 +94,7 @@ The core function `calculateCosts` which receives the core data, for example fro
 
     //Form Part 3
     publicTransports: {
-        isOk,                   //boolean whether this section was correctly filled in
+        isOk,            //boolean whether this section was correctly filled in
         numberOfPeopleInFamily,
         monthlyPassCost
     },
@@ -196,12 +196,12 @@ The returned calculated data object has the following structure:
     },
 
     drivingDistance: {
-        calculated,                             //boolean
-        perMonth,                               //total distance driven per month
-        perYear,                                //total distance driven per year
-        betweenHomeAndJob,                      //distance between home and job (one-way)
-        duringEachWeekend,                      //distance the user drives during weekend
-        averagePerWeek,                         //average distance driven per week        
+        calculated,                //boolean
+        perMonth,                  //total distance driven per month
+        perYear,                   //total distance driven per year
+        betweenHomeAndJob,         //distance between home and job (one-way)
+        duringEachWeekend,         //distance the user drives during weekend
+        averagePerWeek,            //average distance driven per week        
     },
 
     timeSpentInDriving: {
@@ -226,7 +226,7 @@ The returned calculated data object has the following structure:
     },
 
     details: {
-        numberOfDaysPerWeekUserDrivesToJob,     //number of days per week, the user drives to job
+        numberOfDaysPerWeekUserDrivesToJob, //number of days per week, the user drives to job
         ageOfCarInMonths,
         credit:{
             numberOfMonthlyInstalments,
@@ -243,5 +243,6 @@ The returned calculated data object has the following structure:
 
     averageKineticSpeed,
     averageConsumerSpeed  //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
+
 }
 ```
