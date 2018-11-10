@@ -1,4 +1,5 @@
-1. Income
+
+# Income
 
 What is your net income?
 
