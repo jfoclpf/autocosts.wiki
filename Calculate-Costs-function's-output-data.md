@@ -21,8 +21,8 @@ The returned calculated data object has the following structure (the values are 
 
     publicTransports: { 
         calculated,                             //boolean whether the public transports object is filled in       
-        ptOverCarCostsRatioThreshold,           //ratio (total price of public transports)/(total price of car), under which it shows the alternatives of public transports        
-        otherPtOverCarCostsRatioThreshold,      //ratio of (costs of Public Transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)
+        ptCostsOverCarCostsRatioThreshold,           //ratio (total price of public transports)/(total price of car), under which it shows the alternatives of public transports        
+        otherPtCostsOverCarCostsRatioThreshold,      //ratio of (costs of Public Transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)
         taxiPricePerDistance,                   //average price of taxi per unit distance
         display,                                //boolean function that says if public transporst alternatives are shown
         totalCostsOfPublicTransports,           //total costs of public transports for family
