@@ -242,6 +242,6 @@ The returned calculated data object has the following structure:
     totalCostsPerUnitDistance,
 
     averageKineticSpeed,
-    averageConsumerSpeed  //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
+    averageConsumerSpeed                          //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
 }
 ```
