@@ -20,18 +20,23 @@ The returned calculated data object has the following structure (the values are 
     },
 
     publicTransports: { 
-        calculated,                             //boolean whether the public transports object is filled in       
-        ptCostsOverCarCostsRatioThreshold,           //ratio (total price of public transports)/(total price of car), under which it shows the alternatives of public transports        
-        otherPtCostsOverCarCostsRatioThreshold,      //ratio of (costs of Public Transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)
-        taxiPricePerDistance,                   //average price of taxi per unit distance
-        display,                                //boolean function that says if public transporst alternatives are shown
-        totalCostsOfPublicTransports,           //total costs of public transports for family
-        totalAlternativeCostsWhenUserHasNoCar,  //total alternative costs by not having a car
-        ptOverCarCostsRatio,                    //public transports over car costs ratio
-        taxiCosts,                              //usage of taxi as an alternative to car
-        possibleKmDoneByTax,                    //km that could be done by taxi with amount of this.taxiCosts
-        displayOtherPt,                         //boolean for further alternative public transports
-        otherPtCosts                            //costs set to further alternative public transports (train, outside residence city, etc.)
+        calculated,                              //boolean whether the public transports info was calculated
+        totalCostsOfPublicTransports,            //total costs of public transports for whole family              
+        totalAlternativeCostsWhenUserHasNoCar,   //total alternative costs by not having a car
+        furtherPublicTransports:{                //further alternative public transports (train, outside residence city, etc.),
+            display,                             //boolean for further alternative public transports
+            costs,                               //costs set to these further public transports
+        },
+        taxi: {
+            totalCosts,                          //usage of taxi as an alternative to car
+            costPerUnitDistance,                 //average price of taxi per unit distance            
+            possibleKmDoneByTaxi,                //km that could be done by taxi with amount of this.taxiCosts
+        },
+        ratios: {
+            ptCostsOverCarCosts,                 //public transports over car costs ratio
+            ptCostsOverCarCostsThreshold,        //ratio (total price of public transports)/(total price of car), under which it shows the alternatives of public transports
+            furtherPtCostsOverCarCostsThreshold, //ratio of (costs of Public Transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)
+        }
     },
 
     "drivingDistance": {
