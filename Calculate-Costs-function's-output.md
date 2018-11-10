@@ -1,4 +1,4 @@
-The core function `calculate_costs` in the file `coreFunctions.js` gets as input the several fields from the form, and returns an object with the calculated data.
+The core function `calculateCosts` in the file `coreFunctions.js` gets as input the several fields from the form, and returns an object with the calculated data.
 
 The returned calculated data object has the following structure (the values are just a simple example):
 
