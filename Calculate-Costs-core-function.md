@@ -199,10 +199,9 @@ The returned calculated data object has the following structure:
         calculated,                             //boolean
         perMonth,                               //total distance driven per month
         perYear,                                //total distance driven per year
-        numberOfDaysPerWeekUserDrivesToJob,     //number of days per week, the user drives to job
-        distanceBetweenHomeAndJob,              //distance between home and job (one-way)
-        distanceDrivenDuringWeekend,            //distance the user drives during weekend
-        averageDistanceDrivenPerWeek            //average distance driven per week
+        betweenHomeAndJob,                      //distance between home and job (one-way)
+        duringEachWeekend,                      //distance the user drives during weekend
+        averagePerWeek,                         //average distance driven per week        
     },
 
     timeSpentInDriving: {
@@ -226,16 +225,23 @@ The returned calculated data object has the following structure:
         infrastructure
     },
 
-    ageOfCarInMonths,
-    "month_cred": 0,
-    "total_interests": 0,
+    details: {
+        numberOfDaysPerWeekUserDrivesToJob,     //number of days per week, the user drives to job
+        ageOfCarInMonths,
+        credit:{
+            numberOfMonthlyInstalments,
+            totalPaidInInterests
+        }
+    },
 
-    "total_standing_costs_month": 97.67924528301889,
-    "total_running_costs_month": 239.16666666666669,
-    "total_costs_month": 336.84591194968556,
-    "total_costs_year": 4042.1509433962265,
-    "running_costs_p_unit_distance": 1.7083333333333335,
-    "total_costs_p_unit_distance": 2.4060422282120397,
-    "kinetic_speed": 6.363636363636363
+    totalStandingCostsPerMonth,
+    totalRunningCostsPerMonth,
+    totalCostsPerMonth,
+    totalCostsPerYear,
+    runningCostsPerUnitDistance,
+    totalCostsPerUnitDistance,
+
+    averageKineticSpeed,
+    averageConsumerSpeed  //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
 }
 ```
