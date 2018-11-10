@@ -12,7 +12,7 @@ The returned calculated data object has the following structure (the values are 
         roadTaxes,
         fuel,
         maintenance,
-        repairsImprov,
+        repairsImprovements,
         parking,
         tolls,
         fines,
@@ -40,42 +40,40 @@ The returned calculated data object has the following structure (the values are 
     },
 
     "drivingDistance": {
-        "perYear": ,
-        "drive_to_work_days_per_week": 0,
-        "dist_home_job": 0,
-        "journey_weekend": 0,
-        "aver_drive_per_week": 0,
-        "fuel_period_km": "1"
+        calculated,                             //boolean
+        perMonth,                               //total distance driven per month
+        perYear,                                //total distance driven per year
+        numberOfDaysPerWeekUserDrivesToJob,     //number of days per week, the user drives to job
+        distanceBetweenHomeAndJob,              //distance between home and job (one-way)
+        distanceDrivenDuringWeekend,            //distance the user drives during weekend
+        averageDistanceDrivenPerWeek            //average distance driven per week
     },
-    "driving_distance_calculated": true,
-    "time_spent_driving": {
-        "time_home_job": 0,
-        "time_weekend": 0,
-        "min_drive_per_week": 0,
-        "min_drive_per_day": 60,
-        "days_drive_per_month": 22,
-        "hours_drive_per_month": 22,
-        "hours_drive_per_year": 264
+
+    timeSpentInDriving: {
+        calculated,                //boolean
+        minutesBetweenHomeAndJob,  //time (in minutes) driven between home and job
+        minutesInEachWeekend,      //time (in minutes) driven during weekends
+        minutesPerWeek,            //time (in minutes) driven per week
+        minutesPerDay,             //time (in minutes) driven per day
+        daysPerMonth,              //number of days driven per month
+        hoursPerMonth,             //number of hours driven per month
+        hoursPerYear               //number of hours driven per year
     },
-    "time_spent_driving_calculated": true,
-    "external_costs": {
-        "handbook_extern_URL": "http://ec.europa.eu/transport/themes/sustainable/doc/2008_costs_handbook.pdf",
-        "polution": 0.005,
-        "ghg": 0.007,
-        "noise": 0.004,
-        "fatalities": 0.03,
-        "congestion": 0.1,
-        "infrastr": 0.001
+
+    "externalCosts": {
+        handbookOfeExternalCostsURL,
+        pollution,
+        greenHouseGases,
+        noise,
+        fatalities,
+        congestion,
+        infrastructure
     },
-    "distance_per_month": 140,
-    "age_months": 212,
+
+    ageOfCarInMonths,
     "month_cred": 0,
     "total_interests": 0,
-    "fuel_period_km": "1",
-    "fuel_cost_period": "1",
-    "tolls_period": "1",
-    "fines_period": "5",
-    "washing_period": "3",
+
     "total_standing_costs_month": 97.67924528301889,
     "total_running_costs_month": 239.16666666666669,
     "total_costs_month": 336.84591194968556,
