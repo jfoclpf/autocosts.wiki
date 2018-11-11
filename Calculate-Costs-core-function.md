@@ -160,6 +160,8 @@ The returned calculated data object has the following structure:
 
 ```
 {
+    currency,
+
     costs: {
         perMonth: {
             items: {
@@ -190,8 +192,9 @@ The returned calculated data object has the following structure:
     },
 
     speeds: {
+        speedUnitOfMeasurement,    //km/h, mi/h, etc.
         averageKineticSpeed,
-        averageConsumerSpeed  //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
+        averageConsumerSpeed       //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
     },
 
     publicTransports: { 
@@ -237,6 +240,7 @@ The returned calculated data object has the following structure:
 
     drivingDistance: {
         calculated,                //boolean
+        unitOfDistance,            //km, mile, etc.
         perMonth,                  //total distance driven per month
         perYear,                   //total distance driven per year
         betweenHomeAndJob,         //distance between home and job (one-way)
