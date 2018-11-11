@@ -214,7 +214,7 @@ The returned calculated data object has the following structure:
             //ratio (costs of public transports)/(car costs) under which it shows public transports as alternative         
             ptCostsOverCarCostsThresholdForShowPt, 
 
-            //ratio of (costs of public transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)                                                   
+            //ratio (costs of public transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)                                                   
             ptCostsOverCarCostsThresholdForShowFurtherPt, 
         }
     },
