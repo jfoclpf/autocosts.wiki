@@ -162,6 +162,7 @@ The returned calculated data object has the following structure:
 {
     costs: {
         totalPerYear,
+        totalEver,
 
         perMonth: {
             items: {
