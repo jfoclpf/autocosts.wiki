@@ -197,6 +197,7 @@ The returned calculated data object has the following structure:
 
     publicTransports: { 
         calculated,                              //boolean whether the public transports info was calculated
+        toBeDisplayed:                           //boolean whether makes sense to display public transports
         totalCostsOfStandardPublicTransports,    //total costs of public transports in the city with monthly pass              
         furtherPublicTransports: {               //further alternative public transports (train, outside residence city, etc.),
             display,                             //boolean for further alternative public transports
