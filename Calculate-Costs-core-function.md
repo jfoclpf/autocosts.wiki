@@ -230,6 +230,7 @@ The returned calculated data object has the following structure:
         },
         workingTime: {
             hoursPerWeek,      //hours of work per week
+            weeksPerYear,      //weeks of work per year
             monthsPerYear,     //months of work per year
             hoursPerMonth,     //average total working hours per month
             hoursPerYear,      //average total working hours per year
