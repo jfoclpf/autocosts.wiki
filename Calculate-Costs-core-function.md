@@ -175,6 +175,16 @@ The returned calculated data object has the following structure:
         washing
     },
 
+    totalStandingCostsPerMonth,
+    totalRunningCostsPerMonth,
+    totalCostsPerMonth,
+    totalCostsPerYear,
+    runningCostsPerUnitDistance,
+    totalCostsPerUnitDistance,
+
+    averageKineticSpeed,
+    averageConsumerSpeed  //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
+
     publicTransports: { 
         calculated,                              //boolean whether the public transports info was calculated
         totalCostsOfPublicTransports,            //total costs of public transports for whole family              
@@ -233,17 +243,7 @@ The returned calculated data object has the following structure:
             numberOfMonthlyInstalments,
             totalPaidInInterests
         }
-    },
-
-    totalStandingCostsPerMonth,
-    totalRunningCostsPerMonth,
-    totalCostsPerMonth,
-    totalCostsPerYear,
-    runningCostsPerUnitDistance,
-    totalCostsPerUnitDistance,
-
-    averageKineticSpeed,
-    averageConsumerSpeed  //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
+    }
 
 }
 ```
