@@ -160,30 +160,37 @@ The returned calculated data object has the following structure:
 
 ```
 {
-    monthlyCosts: {
-        depreciation,
-        insurance,
-        credit,
-        inspection,
-        roadTaxes,
-        fuel,
-        maintenance,
-        repairsImprovements,
-        parking,
-        tolls,
-        fines,
-        washing
+
+    costs: {
+        monthlyItems: {
+            depreciation,
+            insurance,
+            credit,
+            inspection,
+            roadTaxes,
+            fuel,
+            maintenance,
+            repairsImprovements,
+            parking,
+            tolls,
+            fines,
+            washing
+        },
+        
+        standingCostsPerMonth,
+        runningCostsPerMonth,
+        
+        runningCostsPerUnitDistance,
+        totalCostsPerUnitDistance,
+        
+        totalPerMonth,
+        totalPerYear,
     },
 
-    totalStandingCostsPerMonth,
-    totalRunningCostsPerMonth,
-    totalCostsPerMonth,
-    totalCostsPerYear,
-    runningCostsPerUnitDistance,
-    totalCostsPerUnitDistance,
-
-    averageKineticSpeed,
-    averageConsumerSpeed  //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
+    speed: {
+        averageKineticSpeed,
+        averageConsumerSpeed  //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
+    },
 
     publicTransports: { 
         calculated,                              //boolean whether the public transports info was calculated
