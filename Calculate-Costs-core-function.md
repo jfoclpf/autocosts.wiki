@@ -204,7 +204,7 @@ The returned calculated data object has the following structure:
         taxi: {
             totalCosts,                          //usage of taxi as an alternative to car
             costPerUnitDistance,                 //average price of taxi per unit distance            
-            possibleKmDoneByTaxi,                //km that could be done by taxi with amount of this.taxiCosts
+            possibleDistanceDoneByTaxi,          //km/miles/etc. that could be done by taxi with amount of this.taxiCosts
         },
         totalAlternativeCostsWhenUserHasNoCar,   //total alternative costs by not having a car       
         ratios: {
