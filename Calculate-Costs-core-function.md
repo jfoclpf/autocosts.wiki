@@ -196,8 +196,7 @@ The returned calculated data object has the following structure:
 
     publicTransports: { 
         calculated,                              //boolean whether the public transports info was calculated
-        totalCostsOfPublicTransports,            //total costs of public transports for whole family              
-        totalAlternativeCostsWhenUserHasNoCar,   //total alternative costs by not having a car
+        totalCostsOfStandardPublicTransports,    //total costs of public transports in the city with monthly pass              
         furtherPublicTransports: {               //further alternative public transports (train, outside residence city, etc.),
             display,                             //boolean for further alternative public transports
             costs,                               //costs set to these further public transports
@@ -207,6 +206,7 @@ The returned calculated data object has the following structure:
             costPerUnitDistance,                 //average price of taxi per unit distance            
             possibleKmDoneByTaxi,                //km that could be done by taxi with amount of this.taxiCosts
         },
+        totalAlternativeCostsWhenUserHasNoCar,   //total alternative costs by not having a car       
         ratios: {
             ptCostsOverCarCosts,                 //public transports over car costs ratio
             ptCostsOverCarCostsThreshold,        //ratio (total price of public transports)/(total price of car), under which it shows the alternatives of public transports
