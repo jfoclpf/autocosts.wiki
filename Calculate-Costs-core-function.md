@@ -160,7 +160,6 @@ The returned calculated data object has the following structure:
 
 ```
 {
-
     costs: {
         monthlyItems: {
             depreciation,
@@ -210,6 +209,27 @@ The returned calculated data object has the following structure:
             ptCostsOverCarCostsThreshold,        //ratio (total price of public transports)/(total price of car), under which it shows the alternatives of public transports
             furtherPtCostsOverCarCostsThreshold, //ratio of (costs of Public Transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)
         }
+    },
+
+    financialEffort: {
+        calculated,            //boolean whether the public transports info was calculated
+        income: {
+            averagePerHour,
+            averagePerWeek,
+            averagePerMonth,
+            perYear, 
+        },
+        workingTime: {
+            hoursPerWeek,      //hours of work per week
+            monthsPerYear,     //months of work per year
+            hoursPerMonth,     //average total working hours per month
+            hoursPerYear,      //average total working hours per year
+        },        
+        totalCarCostsPerYear,               //total costs per year
+        workingHoursPerYearToAffordCar,     //hours per year to afford the car
+        workingMonthsPerYearToAffordCar,    //months per year to afford the car
+        daysForCarToBePaid,                 //number of days till the car is paid
+        financialEffortPercentage           //percentage of income that car costs represent
     },
 
     drivingDistance: {
