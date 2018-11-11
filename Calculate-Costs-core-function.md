@@ -190,7 +190,6 @@ The returned calculated data object has the following structure:
     },
 
     speeds: {
-        speedUnitOfMeasurement,    //km/h, mi/h, etc.
         averageKineticSpeed,
         averageConsumerSpeed       //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
     },
@@ -200,7 +199,7 @@ The returned calculated data object has the following structure:
         totalCostsOfStandardPublicTransports,    //total costs of public transports in the city with monthly pass              
         furtherPublicTransports: {               //further alternative public transports (train, outside residence city, etc.),
             display,                             //boolean for further alternative public transports
-            costs,                               //costs set to these further public transports
+            totalCosts,                          //costs set to these further public transports
         },
         taxi: {
             totalCosts,                          //usage of taxi as an alternative to car
@@ -238,7 +237,6 @@ The returned calculated data object has the following structure:
 
     drivingDistance: {
         calculated,                //boolean
-        unitOfDistance,            //km, mile, etc.
         perMonth,                  //total distance driven per month
         perYear,                   //total distance driven per year
         betweenHomeAndJob,         //distance between home and job (one-way)
@@ -277,7 +275,12 @@ The returned calculated data object has the following structure:
         }
     },
 
-    currency,
+    unitsOfMeasurement: {
+        speed,              //km/h, mi/h
+        distance,           //km, mi, etc.
+        currency
+    },
+
     countryCode
 }
 ```
