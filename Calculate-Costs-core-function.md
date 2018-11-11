@@ -161,32 +161,35 @@ The returned calculated data object has the following structure:
 ```
 {
     costs: {
-        monthlyItems: {
-            depreciation,
-            insurance,
-            credit,
-            inspection,
-            roadTaxes,
-            fuel,
-            maintenance,
-            repairsImprovements,
-            parking,
-            tolls,
-            fines,
-            washing
+        perMonth: {
+            items: {
+                depreciation,
+                insurance,
+                credit,
+                inspection,
+                roadTaxes,
+                fuel,
+                maintenance,
+                repairsImprovements,
+                parking,
+                tolls,
+                fines,
+                washing
+            },
+            standingCosts,
+            runningCosts,
+            total
         },
         
-        standingCostsPerMonth,
-        runningCostsPerMonth,
+        perUnitDistance: { //"km", "mile", etc.
+            runningCosts,
+            totalCosts
+        },
         
-        runningCostsPerUnitDistance,
-        totalCostsPerUnitDistance,
-        
-        totalPerMonth,
         totalPerYear,
     },
 
-    speed: {
+    speeds: {
         averageKineticSpeed,
         averageConsumerSpeed  //see for more details https://en.wikipedia.org/wiki/Effects_of_the_car_on_societies#Private_or_internal_costs
     },
