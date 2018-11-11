@@ -31,7 +31,7 @@ The core function `calculateCosts` which receives the core data, for example fro
         numberOfInspections
     },
 
-    car_tax: {
+    roadTaxes: {
         amountPerYear
     },
 
@@ -62,7 +62,7 @@ The core function `calculateCosts` which receives the core data, for example fro
         amountPerYear
     },
 
-    repairs_improv:  {
+    repairsImprovements:  {
         amountPerYear
     },
 
