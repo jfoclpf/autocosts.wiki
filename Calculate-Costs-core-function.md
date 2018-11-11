@@ -209,9 +209,13 @@ The returned calculated data object has the following structure:
         },
         totalAlternativeCostsWhenUserHasNoCar,   //total alternative costs by not having a car       
         ratios: {
-            ptCostsOverCarCosts,                 //public transports over car costs ratio
-            ptCostsOverCarCostsThreshold,        //ratio (total price of public transports)/(total price of car), under which it shows the alternatives of public transports
-            furtherPtCostsOverCarCostsThreshold, //ratio of (costs of Public Transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)
+            ptCostsOverCarCosts,                   //public transports over car costs ratio
+
+            //ratio (costs of public transports)/(car costs) under which it shows public transports as alternative         
+            ptCostsOverCarCostsThresholdForShowPt, 
+
+            //ratio of (costs of public transports)/(car costs) under which shows other alternatives, with further public transports (intercity trains for example)                                                   
+            ptCostsOverCarCostsThresholdForShowFurtherPt, 
         }
     },
 
