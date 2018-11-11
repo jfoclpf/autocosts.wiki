@@ -160,9 +160,9 @@ The returned calculated data object has the following structure:
 
 ```
 {
-    currency,
-
     costs: {
+        totalPerYear,
+
         perMonth: {
             items: {
                 depreciation,
@@ -187,8 +187,6 @@ The returned calculated data object has the following structure:
             runningCosts,
             totalCosts
         },
-        
-        totalPerYear,
     },
 
     speeds: {
@@ -277,7 +275,9 @@ The returned calculated data object has the following structure:
             numberOfMonthlyInstalments,
             totalPaidInInterests
         }
-    }
+    },
 
+    currency,
+    countryCode
 }
 ```
