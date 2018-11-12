@@ -266,11 +266,12 @@ The returned calculated data object has the following structure:
         calculated,                //boolean
         handbookOfeExternalCostsURL,
         pollution,
-        greenHouseGases,
+        greenhouseGases,
         noise,
         fatalities,
         congestion,
-        infrastructure
+        infrastructure,
+        total
     },
 
     details: {
