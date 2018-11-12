@@ -2,7 +2,7 @@
 
 The core function `calculateCosts` which receives the core data, for example from the user input form, and calculates and outputs the car costs object, has as input, an object with the following structure:
 
-```
+```javascript
 {
     depreciation: {
         acquisitionMonth,  
@@ -158,7 +158,7 @@ The core function `calculateCosts` in the file `coreFunctions.js` gets as input 
 
 The returned calculated data object has the following structure:
 
-```
+```javascript
 {
     costs: {
         totalPerYear,
