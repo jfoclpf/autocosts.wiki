@@ -4,6 +4,8 @@
 MainModule
    |
    |--- calculatorModule
+   |        |
+   |        |--- conversionsModule
    |
    |--- transferDataModule
    |
