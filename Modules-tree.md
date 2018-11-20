@@ -14,8 +14,8 @@ MainModule
    |        |--- validateFormModule
    |
    |--- resultsModule
-   |        |
-   |        |--- chartsModule
-   |
-   |--- pdfModule
+            |
+            |--- chartsModule
+            |--- pdfModule
+ 
 ```
