@@ -1,21 +1,20 @@
 ## Modules tree
 
 ```
-app
- |
- |--- calculatorModule
- |        |
- |        |--- conversionsModule
- |
- |--- transferDataModule
- |
- |--- userFormModule
- |        |
- |        |--- validateFormModule
- |
- |--- resultsModule
-          |
-          |--- chartsModule
-          |--- pdfModule
- 
+autocosts
+   |
+   |--- calculatorModule
+   |        |
+   |        |--- conversionsModule
+   |
+   |--- transferDataModule
+   |
+   |--- userFormModule
+   |        |
+   |        |--- validateFormModule
+   |
+   |--- resultsModule
+            |
+            |--- chartsModule
+            |--- pdfModule
 ```
