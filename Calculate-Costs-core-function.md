@@ -244,11 +244,14 @@ The returned calculated data object has the following structure:
 
     drivingDistance: {
         calculated,                //boolean
+        perWeek,                   //average distance driven per month
         perMonth,                  //total distance driven per month
         perYear,                   //total distance driven per year
         betweenHomeAndJob,         //distance between home and job (one-way)
         duringEachWeekend,         //distance the user drives during weekend
-        averagePerWeek,            //average distance driven per week        
+        details: {
+            daysPerWeekUserDrivesToJob,
+        }    
     },
 
     timeSpentInDriving: {
