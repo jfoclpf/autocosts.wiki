@@ -1,0 +1,20 @@
+We follow Javascript on browsers variable:  `window.location`
+
+```
+protocol://username:password@hostname:port/pathname?search#hash
+-----------------------------href------------------------------
+                             -----host----
+-----------      origin      -------------
+```
+
+ - `protocol` - protocol scheme of the URL, including the final ':'
+ - `hostname` - domain name
+ - `port` - port number
+ - `pathname` - /pathname
+ - `search` - ?parameters
+ - `hash` - #fragment_identifier
+ - `username` - username specified before the domain name
+ - `password` - password specified before the domain name
+ - `href` - the entire URL
+ - `origin` - protocol://hostname:port
+ - `host` - hostname:port
