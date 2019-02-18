@@ -19,4 +19,6 @@ protocol://username:password@hostname:port/pathname?search#hash
  - `origin` - protocol://hostname:port
  - `host` - hostname:port
 
+Variable names should be proceeded by `url`, for example `urlHref`.
+
 Also check [question from SO](https://stackoverflow.com/questions/54722548/url-parts-canonical-terminology)
