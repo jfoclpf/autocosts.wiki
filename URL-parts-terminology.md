@@ -18,3 +18,5 @@ protocol://username:password@hostname:port/pathname?search#hash
  - `href` - the entire URL
  - `origin` - protocol://hostname:port
  - `host` - hostname:port
+
+Also check [question from SO](https://stackoverflow.com/questions/54722548/url-parts-canonical-terminology)
