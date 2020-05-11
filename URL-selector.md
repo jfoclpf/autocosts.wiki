@@ -2,5 +2,5 @@ This web site uses several domain names, all with a TLD extension of .info and a
 
 ![](https://github.com/jfoclpf/autocosts/blob/expressjs/docs/domains_map_english.jpg?raw=true)
 
-![](https://github.com/jfoclpf/autocosts/blob/expressjs/docs/flowchart%20url_selector%20autocosts.png?raw=true)
+![](https://user-images.githubusercontent.com/3984909/81613773-528a3200-93df-11ea-86bf-851964b77ec4.png)
 
