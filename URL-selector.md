@@ -21,6 +21,6 @@ protocol://username:password@hostname:port/pathname?search#hash
 * If the domain name and Country Code combination is valid renders the page, if not redirect to the URL corresponding to the valid combination
 * For a specific Country Code (CC) there is only one single valid combination
 * When for a specific Country there is a domain with a ccTLD, the URL shall be simply http[s]//domainName (ex: autocustos.pt)
-* When for a specific Country there is no domain with a ccTLD, the URL shall be http[s]//domainName/cc. (example http[s]//autocosts.info/ar, http[s]//autocosts.info/co or http[s]//autocustos.info/br)
+* When for a specific Country there is no domain with a ccTLD, the URL shall be http[s]//domainName/cc (example http[s]//autocosts.info/ar, http[s]//autocosts.info/co or http[s]//autocustos.info/br).
  
 
