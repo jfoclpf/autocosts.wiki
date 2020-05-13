@@ -13,7 +13,7 @@ protocol://username:password@hostname:port/pathname?search#hash
 
 ## Flowchart
 
-![](https://user-images.githubusercontent.com/3984909/81613773-528a3200-93df-11ea-86bf-851964b77ec4.png)
+![](https://user-images.githubusercontent.com/3984909/81860264-cefb4d00-9566-11ea-84b1-ccfb3f29c8b9.png)
 
 ## Procedure
 
