@@ -17,7 +17,7 @@ protocol://username:password@hostname:port/pathname?search#hash
 
 ## Procedure
 
-* The domain is entered in the format http[s]//domainName/cc or simply http[s]//domainName, that is
+* The domain is entered in the format http[s]//domainName/cc or simply http[s]//domainName
 * If the domain name and Country Code combination is valid renders the page, if not redirect to the URL corresponding to the valid combination
 * For a specific Country Code (CC) there is only one single valid combination
 * When for a specific Country there is a domain with a ccTLD, the URL shall be simply http[s]//domainName (ex: autocustos.pt)
