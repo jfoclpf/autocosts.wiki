@@ -18,9 +18,16 @@ protocol://username:password@hostname:port/pathname?search#hash
 ## Procedure
 
 * The domain is entered in the format http[s]//domainName/cc or simply http[s]//domainName
-* If the domain name and Country Code combination is valid renders the page, if not redirect to the URL corresponding to the valid combination
 * For a specific Country Code (CC) there is only one single valid combination
 * When for a specific Country there is a domain with a ccTLD, the URL shall be simply http[s]//domainName (ex: autocustos.pt)
 * When for a specific Country there is no domain with a ccTLD, the URL shall be http[s]//domainName/cc (example http[s]//autocosts.info/ar, http[s]//autocosts.info/co or http[s]//autocustos.info/br).
- 
 
+### When user inputs `domainName/cc`
+
+* If the domain name and Country Code combination is valid renders the page, if not redirect to the URL corresponding to the valid combination
+
+### When user inputs `domainName`
+
+* If name (ex: autocosti) of domain (ex: autocosti.info) is recognised (belongs to a known host) and associated with only one host (IT:autocosti.it) forward to said host. Thus forward autocosti.info => autocosti.it
+* If name (ex:autocustos) of domain (ex:autocustos.info) is recognised but associated with more than one country (ex: PT:autocustos.pt and BR:autocustos.info) forward according to locale. Thus autocustos.info forwards according to locale
+* Forwards according to locale in any other situation
