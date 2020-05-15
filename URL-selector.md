@@ -24,10 +24,10 @@ protocol://username:password@hostname:port/pathname?search#hash
 
 ### When user inputs `domainName/cc`
 
-* If the domain name and Country Code combination is valid renders the page, if not redirect to the URL corresponding to the valid combination
+* If the domain name (domainName, ex: 'autocustos.info') and Country Code (ex: 'br') combination is valid renders the page, if not redirect to the URL corresponding to the valid combination, considering the Country Code
 
 ### When user inputs `domainName`
 
-* If name (ex: autocosti) of domain (ex: autocosti.info) is recognised (belongs to a known host) and associated with only one host (IT:autocosti.it) forward to said host. Thus forward autocosti.info => autocosti.it
-* If name (ex:autocustos) of domain (ex:autocustos.info) is recognised but associated with more than one country (ex: PT:autocustos.pt and BR:autocustos.info) forward according to locale. Thus autocustos.info forwards according to locale
+* If the name (ex: autocosti) of domain (ex: autocosti.info) is recognised (belongs to a known host) and associated with only one host (IT:autocosti.it) forward to said host. Thus forward autocosti.info => autocosti.it
+* If the name (ex:autocustos) of domain (ex:autocustos.info) is recognised but associated with more than one country (ex: PT:autocustos.pt and BR:autocustos.info) forward according to locale. Thus autocustos.info forwards according to locale
 * Forwards according to locale in any other situation
