@@ -6,9 +6,9 @@ The rules to assess the country standard domain for each country available in th
 
 1. The domain must be written in of the language of the country, literally in such language [auto][costs].CC where CC stands for the ISO country code to which said language makes reference.
 
-2. If the preceding possibility is not available, the top level domain (TLD) shall be .info, i.e., the domain shall be [auto][costs].info
+2. If the preceding possibility is not available, the top level domain (TLD) shall be .info, i.e., the domain shall be in the respective language [auto][costs].info
 
-3. If the preceding possibility is not available, the top level domain (TLD) shall be .app, i.e., the domain shall be autocosts.info
+3. If the preceding possibility is not available, the the domain shall be autocosts.info
 
 
 ## Registered domains
