@@ -8,7 +8,7 @@ The rules to assess the country standard domain for each country available in th
 
 2. If the preceding possibility is not available, the top level domain (TLD) shall be .info, i.e., the domain shall be [auto][costs].info
 
-3. If the preceding possibility is not available, the top level domain (TLD) shall be .app, i.e., the domain shall be [auto][costs].app
+3. If the preceding possibility is not available, the top level domain (TLD) shall be .app, i.e., the domain shall be autocosts.info
 
 
 ## Registered domains
