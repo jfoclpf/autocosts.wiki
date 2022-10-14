@@ -1,3 +1,5 @@
+**This information is mostly deprecated, since from October 2022, due to cost control, all countries will be using only the host autocosts.info.**
+
 [This website has several domains associated with it](https://autocosts.info/domains), having a TLD extension of .info or the respective country code (ccTLD) and a test version with a TLD extension of .dev. The server side code shall thus forward the page if the entry URL is not correctly typed according to the domain name vs. country code combinatorial rules.
 
 ## Terminology
